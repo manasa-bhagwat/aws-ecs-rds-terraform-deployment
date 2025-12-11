@@ -1,0 +1,16 @@
+# Terraform
+*.tfstate
+*.tfstate.*
+.terraform/
+terraform.tfvars
+*.tfplan
+
+# Java / JARs
+*.jar
+
+# Docker
+*.log
+
+# IDE
+.idea/
+.vscode/
